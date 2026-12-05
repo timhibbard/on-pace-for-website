@@ -1,3 +1,5 @@
+> **Moved.** This site now lives at https://busgood.com/app/on-pace-for/marketing/ and its source is in [timhibbard.github.io](https://github.com/timhibbard/timhibbard.github.io/tree/main/app/on-pace-for/marketing). The HTML pages here only redirect, so old links keep working.
+
 # On Pace For - Marketing Website
 
 Marketing website for **On Pace For**, an iOS app that projects your steps, exercise minutes, and Move calories to the end of the day, week, month, and year.
